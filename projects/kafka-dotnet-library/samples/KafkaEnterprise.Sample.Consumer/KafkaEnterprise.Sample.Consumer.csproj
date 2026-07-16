@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-KafkaEnterprise.Sample.Consumer-5ea5a0fe-4ae6-403e-9251-27a7c7b94978</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\KafkaEnterprise\KafkaEnterprise.csproj" />
+    <ProjectReference Include="..\..\src\KafkaEnterprise.Abstractions\KafkaEnterprise.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

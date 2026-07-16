@@ -1,0 +1,43 @@
+name: KafkaEnterprise CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "projects/kafka-dotnet-library/**"
+      - ".github/workflows/kafka-dotnet-library.yml"
+  pull_request:
+    paths:
+      - "projects/kafka-dotnet-library/**"
+      - ".github/workflows/kafka-dotnet-library.yml"
+
+defaults:
+  run:
+    working-directory: projects/kafka-dotnet-library
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Restore
+        run: dotnet restore KafkaEnterprise.sln
+
+      - name: Build
+        run: dotnet build KafkaEnterprise.sln --no-restore --configuration Release
+
+      - name: Test
+        run: dotnet test KafkaEnterprise.sln --no-build --configuration Release --logger "trx;LogFileName=test-results.trx"
+
+      - name: Publish test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results
+          path: projects/kafka-dotnet-library/**/TestResults/*.trx

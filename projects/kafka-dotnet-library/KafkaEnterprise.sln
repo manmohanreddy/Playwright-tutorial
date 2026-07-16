@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{80CBBC78-F1A3-49F4-8D6A-EB6A508865F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KafkaEnterprise.Abstractions", "src\KafkaEnterprise.Abstractions\KafkaEnterprise.Abstractions.csproj", "{884350CB-503A-4A56-92A0-61CB11DB3912}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KafkaEnterprise", "src\KafkaEnterprise\KafkaEnterprise.csproj", "{48778433-DACD-4212-9A9D-2A3C5FDC2CEB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{A59AF544-0DE2-464D-99AC-AC16F1DAA403}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KafkaEnterprise.Tests", "tests\KafkaEnterprise.Tests\KafkaEnterprise.Tests.csproj", "{71C8635F-96F8-4B43-81A1-D6F1983FB0CE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "samples", "samples", "{A6AAAE05-BCA4-42A3-9D43-73030907AD87}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KafkaEnterprise.Sample.Producer", "samples\KafkaEnterprise.Sample.Producer\KafkaEnterprise.Sample.Producer.csproj", "{CE692BE9-379F-45E6-BDA3-E5A5214AC8B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KafkaEnterprise.Sample.Consumer", "samples\KafkaEnterprise.Sample.Consumer\KafkaEnterprise.Sample.Consumer.csproj", "{D8C3A76B-4AF7-4162-841B-C21425FF2237}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{884350CB-503A-4A56-92A0-61CB11DB3912}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{884350CB-503A-4A56-92A0-61CB11DB3912}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{884350CB-503A-4A56-92A0-61CB11DB3912}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{884350CB-503A-4A56-92A0-61CB11DB3912}.Release|Any CPU.Build.0 = Release|Any CPU
+		{48778433-DACD-4212-9A9D-2A3C5FDC2CEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48778433-DACD-4212-9A9D-2A3C5FDC2CEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48778433-DACD-4212-9A9D-2A3C5FDC2CEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48778433-DACD-4212-9A9D-2A3C5FDC2CEB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71C8635F-96F8-4B43-81A1-D6F1983FB0CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71C8635F-96F8-4B43-81A1-D6F1983FB0CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71C8635F-96F8-4B43-81A1-D6F1983FB0CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71C8635F-96F8-4B43-81A1-D6F1983FB0CE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE692BE9-379F-45E6-BDA3-E5A5214AC8B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE692BE9-379F-45E6-BDA3-E5A5214AC8B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE692BE9-379F-45E6-BDA3-E5A5214AC8B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE692BE9-379F-45E6-BDA3-E5A5214AC8B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8C3A76B-4AF7-4162-841B-C21425FF2237}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8C3A76B-4AF7-4162-841B-C21425FF2237}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8C3A76B-4AF7-4162-841B-C21425FF2237}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8C3A76B-4AF7-4162-841B-C21425FF2237}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{884350CB-503A-4A56-92A0-61CB11DB3912} = {80CBBC78-F1A3-49F4-8D6A-EB6A508865F7}
+		{48778433-DACD-4212-9A9D-2A3C5FDC2CEB} = {80CBBC78-F1A3-49F4-8D6A-EB6A508865F7}
+		{71C8635F-96F8-4B43-81A1-D6F1983FB0CE} = {A59AF544-0DE2-464D-99AC-AC16F1DAA403}
+		{CE692BE9-379F-45E6-BDA3-E5A5214AC8B6} = {A6AAAE05-BCA4-42A3-9D43-73030907AD87}
+		{D8C3A76B-4AF7-4162-841B-C21425FF2237} = {A6AAAE05-BCA4-42A3-9D43-73030907AD87}
+	EndGlobalSection
+EndGlobal
